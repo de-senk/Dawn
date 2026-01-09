@@ -8,12 +8,7 @@
 //stbi_zlib_compress :: (data: *u8, data_len: s32, out_len: *s32, quality: s32) -> *u8 #foreign webgpu_dawn;
 
 
-
-#if 0 {
-WGPUStringView :: string;
-} else {
 WGPUStringView :: struct { data:   *u8; length: u64; }
-}
 
 WGPUFlags :: u64;
 WGPUBool :: u32;
